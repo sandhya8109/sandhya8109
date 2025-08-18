@@ -1,6 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=sandhya8109&color=brightgreen)
 - 👋 Hi, I’m <b><i>Sandhya Rimal</b></i>
-- 👀 I’m interested in software Development,Data Analysis, and UI/UX, Vibe Coding.  
+- 👀 I’m interested in software Development,Data Analysis, and UI/UX, and Vibe Coding.  
 - 🌱 I’m currently Studying Master's in Computer Science at University of Central Oklahoma
 - 🤝 How to reach me <i>sandyrimal07@gmail.com</i>
 - 🔍Find me on linkedln : https://www.linkedin.com/in/sandhyarimal/
