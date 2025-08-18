@@ -18,7 +18,7 @@
 
 Language & Tool:  
 
-[![My Skills](https://skillicons.dev/icons?i=python, java,c,javascript,php,react,bootstrap,tailwind css,figma,postgresql,pandas,matplotlib,seaborn, git,github,vscode)]()
+[![My Skills](https://skillicons.dev/icons?i=python,java,c,javascript,php,react,bootstrap,tailwindcss,figma,postgresql,pandas,matplotlib,seaborn,git,github,vscode)](https://github.com/sandhya8109)
 
 ### :fire: My Stats :
 [![GitHub Streak](https://streak-stats.demolab.com/?user=sandhya8109&theme=monokai)](https://git.io/streak-stats)
