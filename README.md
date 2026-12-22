@@ -1,24 +1,18 @@
-![](https://komarev.com/ghpvc/?username=sandhya8109&color=brightgreen)
-- 👋 Hi, I’m <b><i>Sandhya Rimal</b></i>
-- 👀 I’m interested in software Development,Data Analysis, and UI/UX, and Vibe Coding.  
-- 🌱 I’m currently Studying Master's in Computer Science at University of Central Oklahoma
-- 🤝 How to reach me <i>sandyrimal07@gmail.com</i>
-- 🔍Find me on linkedln : https://www.linkedin.com/in/sandhyarimal/
+# Hi, I'm Sandhya Rimal
 
-  
+Applied AI & full-stack software engineer. M.S. in Computer Science, University of Central Oklahoma (Dec 2026), based in Edmond, OK — open to remote roles anywhere in the U.S. and relocation.
 
-![trophy](https://github-profile-trophy.vercel.app/?username=sandhya8109&theme=monokai)
+## Featured Projects
 
+- [Multi-Agent AI Workflow Builder](https://github.com/sandhya8109/multi-agent-builder) — deployed Next.js/TypeScript platform to assemble DAG pipelines from 8 reusable agent types, with a topological execution engine, Groq/OpenAI fallback, and an in-memory RAG node.
+- [Smart Budget Tracker](https://github.com/sandhya8109/Spending_Tracker) — FastAPI + PostgreSQL + React budgeting app with OCR receipt scanning, BERT/TF-IDF expense categorization, and Prophet forecasts.
+- [The Unofficial Guide](https://github.com/sandhya8109/ai201-project1-unofficial-guide-starter) — source-cited RAG Q&A system over 10 sources / 376 chunks with ChromaDB embeddings and Llama 3.3.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya8109&theme=monokai&hide_progress=true)
+## Skills
 
+Python · TypeScript · JavaScript · SQL · Java · React · Next.js · FastAPI · PostgreSQL · RAG · PyTorch · Hugging Face
 
-  ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=sandhya8109&theme=monokai&show_icons=true)
+## Contact
 
-
-Language & Tool:  
-
-[![My Skills](https://skillicons.dev/icons?i=python,java,c,javascript,php,react,bootstrap,tailwindcss,figma,git,github,vscode)](https://github.com/sandhya8109)
-
-### :fire: My Stats :
-[![GitHub Streak](https://streak-stats.demolab.com/?user=sandhya8109&theme=monokai)](https://git.io/streak-stats)
+- Email: srimal8109@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sandhyarimal
